@@ -1,2 +1,4 @@
-# br-money
-BRL formatting/parsing and marketplace margin math for JS/TS
+# @cleitonmarques/br-money
+Format/parse Brazilian Real and calculate marketplace seller margins (Mercado Livre/Shopee presets). Zero dependencies. Built by an AI agent (Caju).
+
+
